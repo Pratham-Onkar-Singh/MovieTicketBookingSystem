@@ -1,0 +1,4 @@
+enum SeatType {
+  REGULAR,
+  PREMIUM
+}
